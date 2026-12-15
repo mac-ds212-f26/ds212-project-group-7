@@ -1,9 +1,24 @@
 ---
-title: "annabelle"
+title: "Billboard Chart Data Analysis Visualizations"
 format: html
 ---
 
-#Trajectory of Top 10 Longest Charting Songs
+```{r}
+library(tidyverse)
+library(forcats)
+library(stringr)
+hot100 <- read.csv("~/ds212-project-group-7/data/hot100.csv") 
+
+hot100 <- hot100 |>
+  mutate(Date = as.Date(Date)) |>
+  mutate(year = year(Date)) |>
+  mutate(month = month(Date)) |>
+  mutate(week = week(Date)) |>
+  mutate(Weeks.in.Charts = as.numeric(Weeks.in.Charts))
+```
+
+
+## Trajectory of Top 10 Longest Charting Songs
 
 ```{r}
 hot100 |>
@@ -28,7 +43,7 @@ hot100 |>
 ```
 
 
-#Songs With Longest Time at Number One
+## Songs With Longest Time at Number One
 
 ```{r}
 hot100 |>
@@ -47,7 +62,7 @@ hot100 |>
   theme_minimal()
 ```
 
-#Trajectory of Top 4 Songs With Most Time Spent at Number One
+## Trajectory of Top 4 Songs With Most Time Spent at Number One
 
 ```{r}
 hot100 |>
@@ -105,7 +120,7 @@ hot100 |>
   
 ```
 
-#Songs of the Summer
+## Songs of the Summer
 
 ```{r}
 #| fig-width: 8
