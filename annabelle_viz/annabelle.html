@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>annabelle – Exploring Trends in Music Popularity</title>
+<title>Billboard Chart Data Analysis Visualizations – Exploring Trends in Music Popularity</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -70,7 +70,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../Ebyan_visualization" rel="next">
+<link href="../ebyan.html" rel="next">
 <link href="../index.html" rel="prev">
 <script src="../site_libs/cookie-consent/cookie-consent.js"></script>
 <link href="../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
@@ -310,7 +310,7 @@ cookieconsent.run({
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../annabelle_viz/annabelle.html"><span class="chapter-title">annabelle</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../annabelle_viz/annabelle.html"><span class="chapter-title">Billboard Chart Data Analysis Visualizations</span></a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -354,7 +354,12 @@ cookieconsent.run({
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../annabelle_viz/annabelle.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">annabelle</span></a>
+  <a href="../annabelle_viz/annabelle.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">Billboard Chart Data Analysis Visualizations</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../ebyan.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">The Unlikely Odds of Making It Big</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
@@ -404,21 +409,30 @@ cookieconsent.run({
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
-        
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active" data-toc-expanded="99">
+    <h2 id="toc-title">Table of contents</h2>
+   
+  <ul>
+  <li><a href="#trajectory-of-top-10-longest-charting-songs" id="toc-trajectory-of-top-10-longest-charting-songs" class="nav-link active" data-scroll-target="#trajectory-of-top-10-longest-charting-songs">Trajectory of Top 10 Longest Charting Songs</a></li>
+  <li><a href="#songs-with-longest-time-at-number-one" id="toc-songs-with-longest-time-at-number-one" class="nav-link" data-scroll-target="#songs-with-longest-time-at-number-one">Songs With Longest Time at Number One</a></li>
+  <li><a href="#trajectory-of-top-4-songs-with-most-time-spent-at-number-one" id="toc-trajectory-of-top-4-songs-with-most-time-spent-at-number-one" class="nav-link" data-scroll-target="#trajectory-of-top-4-songs-with-most-time-spent-at-number-one">Trajectory of Top 4 Songs With Most Time Spent at Number One</a></li>
+  <li><a href="#songs-of-the-summer" id="toc-songs-of-the-summer" class="nav-link" data-scroll-target="#songs-of-the-summer">Songs of the Summer</a></li>
+  </ul>
+</nav>
     </div>
 <!-- main -->
-<main class="content column-page-right" id="quarto-document-content">
+<main class="content column-body" id="quarto-document-content">
 
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<div class="quarto-title-block"><div><h1 class="title"><span class="chapter-title">annabelle</span></h1><button type="button" class="btn code-tools-button dropdown-toggle" id="quarto-code-tools-menu" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi"></i> Code</button><ul class="dropdown-menu dropdown-menu-end" aria-labelelledby="quarto-code-tools-menu"><li><a id="quarto-show-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Show All Code</a></li><li><a id="quarto-hide-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Hide All Code</a></li><li><hr class="dropdown-divider"></li><li><a id="quarto-view-source" class="dropdown-item" href="javascript:void(0)" role="button">View Source</a></li></ul></div></div>
+<div class="quarto-title-block"><div><h1 class="title"><span class="chapter-title">Billboard Chart Data Analysis Visualizations</span></h1><button type="button" class="btn code-tools-button dropdown-toggle" id="quarto-code-tools-menu" data-bs-toggle="dropdown" aria-expanded="false"><i class="bi"></i> Code</button><ul class="dropdown-menu dropdown-menu-end" aria-labelelledby="quarto-code-tools-menu"><li><a id="quarto-show-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Show All Code</a></li><li><a id="quarto-hide-all-code" class="dropdown-item" href="javascript:void(0)" role="button">Hide All Code</a></li><li><hr class="dropdown-divider"></li><li><a id="quarto-view-source" class="dropdown-item" href="javascript:void(0)" role="button">View Source</a></li></ul></div></div>
 </div>
 
 
 
-<div class="quarto-title-meta column-page-right">
+<div class="quarto-title-meta column-body">
 
     
   
@@ -446,7 +460,8 @@ cookieconsent.run({
 <span id="cb1-11"><a href="#cb1-11" aria-label="11"></a>  <span class="fu">mutate</span>(<span class="at">Weeks.in.Charts =</span> <span class="fu">as.numeric</span>(Weeks.in.Charts))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
-<p>#Trajectory of Top 10 Longest Charting Songs</p>
+<section id="trajectory-of-top-10-longest-charting-songs" class="level1">
+<h1>Trajectory of Top 10 Longest Charting Songs</h1>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -496,7 +511,9 @@ cookieconsent.run({
 </div>
 </div>
 </div>
-<p>#Songs With Longest Time at Number One</p>
+</section>
+<section id="songs-with-longest-time-at-number-one" class="level1">
+<h1>Songs With Longest Time at Number One</h1>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -523,7 +540,9 @@ cookieconsent.run({
 </div>
 </div>
 </div>
-<p>#Trajectory of Top 4 Songs With Most Time Spent at Number One</p>
+</section>
+<section id="trajectory-of-top-4-songs-with-most-time-spent-at-number-one" class="level1">
+<h1>Trajectory of Top 4 Songs With Most Time Spent at Number One</h1>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -615,7 +634,9 @@ cookieconsent.run({
 </div>
 </div>
 </div>
-<p>#Songs of the Summer</p>
+</section>
+<section id="songs-of-the-summer" class="level1">
+<h1>Songs of the Summer</h1>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -652,6 +673,7 @@ cookieconsent.run({
 
 <!-- -->
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
@@ -1123,20 +1145,20 @@ cookieconsent.run({
     }
   });
   </script>
-<nav class="page-navigation column-page-right">
+<nav class="page-navigation column-body">
   <div class="nav-page nav-page-previous">
       <a href="../index.html" class="pagination-link" aria-label="Music Popularity: How Have Top Songs Changed Over Time">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text"><span class="chapter-title">Music Popularity: How Have Top Songs Changed Over Time</span></span>
       </a>          
   </div>
   <div class="nav-page nav-page-next">
-      <a href="../Ebyan_visualization" class="pagination-link" aria-label="">
-        <span class="nav-page-text"></span> <i class="bi bi-arrow-right-short"></i>
+      <a href="../ebyan.html" class="pagination-link" aria-label="The Unlikely Odds of Making It Big">
+        <span class="nav-page-text"><span class="chapter-title">The Unlikely Odds of Making It Big</span></span> <i class="bi bi-arrow-right-short"></i>
       </a>
   </div>
 </nav><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb11" data-shortcodes="false"><pre class="sourceCode numberSource markdown number-lines code-with-copy"><code class="sourceCode markdown"><span id="cb11-1"><a href="#cb11-1" aria-label="1"></a><span class="co">---</span></span>
-<span id="cb11-2"><a href="#cb11-2" aria-label="2"></a><span class="an">title:</span><span class="co"> "annabelle"</span></span>
+<span id="cb11-2"><a href="#cb11-2" aria-label="2"></a><span class="an">title:</span><span class="co"> "Billboard Chart Data Analysis Visualizations"</span></span>
 <span id="cb11-3"><a href="#cb11-3" aria-label="3"></a><span class="an">format:</span><span class="co"> html</span></span>
 <span id="cb11-4"><a href="#cb11-4" aria-label="4"></a><span class="co">---</span></span>
 <span id="cb11-5"><a href="#cb11-5" aria-label="5"></a></span>
@@ -1155,7 +1177,7 @@ cookieconsent.run({
 <span id="cb11-20"><a href="#cb11-20" aria-label="18"></a><span class="in">```</span></span>
 <span id="cb11-21"><a href="#cb11-21" aria-label="19"></a></span>
 <span id="cb11-22"><a href="#cb11-22" aria-label="20"></a></span>
-<span id="cb11-23"><a href="#cb11-23" aria-label="21"></a>#Trajectory of Top 10 Longest Charting Songs</span>
+<span id="cb11-23"><a href="#cb11-23" aria-label="21"></a><span class="fu"># Trajectory of Top 10 Longest Charting Songs</span></span>
 <span id="cb11-24"><a href="#cb11-24" aria-label="22"></a></span>
 <span id="cb11-27"><a href="#cb11-27" aria-label="23"></a><span class="in">```{r}</span></span>
 <span id="cb11-28"><a href="#cb11-28" aria-label="24"></a>hot100 <span class="sc">|&gt;</span></span>
@@ -1180,7 +1202,7 @@ cookieconsent.run({
 <span id="cb11-47"><a href="#cb11-47" aria-label="43"></a><span class="in">```</span></span>
 <span id="cb11-48"><a href="#cb11-48" aria-label="44"></a></span>
 <span id="cb11-49"><a href="#cb11-49" aria-label="45"></a></span>
-<span id="cb11-50"><a href="#cb11-50" aria-label="46"></a>#Songs With Longest Time at Number One</span>
+<span id="cb11-50"><a href="#cb11-50" aria-label="46"></a><span class="fu"># Songs With Longest Time at Number One</span></span>
 <span id="cb11-51"><a href="#cb11-51" aria-label="47"></a></span>
 <span id="cb11-54"><a href="#cb11-54" aria-label="48"></a><span class="in">```{r}</span></span>
 <span id="cb11-55"><a href="#cb11-55" aria-label="49"></a>hot100 <span class="sc">|&gt;</span></span>
@@ -1199,7 +1221,7 @@ cookieconsent.run({
 <span id="cb11-68"><a href="#cb11-68" aria-label="62"></a>  <span class="fu">theme_minimal</span>()</span>
 <span id="cb11-69"><a href="#cb11-69" aria-label="63"></a><span class="in">```</span></span>
 <span id="cb11-70"><a href="#cb11-70" aria-label="64"></a></span>
-<span id="cb11-71"><a href="#cb11-71" aria-label="65"></a>#Trajectory of Top 4 Songs With Most Time Spent at Number One</span>
+<span id="cb11-71"><a href="#cb11-71" aria-label="65"></a><span class="fu"># Trajectory of Top 4 Songs With Most Time Spent at Number One</span></span>
 <span id="cb11-72"><a href="#cb11-72" aria-label="66"></a></span>
 <span id="cb11-75"><a href="#cb11-75" aria-label="67"></a><span class="in">```{r}</span></span>
 <span id="cb11-76"><a href="#cb11-76" aria-label="68"></a>hot100 <span class="sc">|&gt;</span></span>
@@ -1257,7 +1279,7 @@ cookieconsent.run({
 <span id="cb11-128"><a href="#cb11-128" aria-label="120"></a>  </span>
 <span id="cb11-129"><a href="#cb11-129" aria-label="121"></a><span class="in">```</span></span>
 <span id="cb11-130"><a href="#cb11-130" aria-label="122"></a></span>
-<span id="cb11-131"><a href="#cb11-131" aria-label="123"></a>#Songs of the Summer</span>
+<span id="cb11-131"><a href="#cb11-131" aria-label="123"></a><span class="fu"># Songs of the Summer</span></span>
 <span id="cb11-132"><a href="#cb11-132" aria-label="124"></a></span>
 <span id="cb11-135"><a href="#cb11-135" aria-label="125"></a><span class="in">```{r}</span></span>
 <span id="cb11-136"><a href="#cb11-136" aria-label="126"></a><span class="co">#| fig-width: 8</span></span>
