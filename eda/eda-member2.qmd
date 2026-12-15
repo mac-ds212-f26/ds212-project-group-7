@@ -8,38 +8,12 @@ Loading Data
 ```{r}
 library(tidyverse)
 library(forcats)
-billboard <- read.csv("~/ds212-project-group-7/data/billboard200.csv")
-billboard <- billboard |>
-  select(-Image.URL)
-```
-
-```{r}
 library(stringr)
-```
-
-Date
-```{r}
-billboard |>
-  ggplot(aes(x = Date)) +
-  geom_bar()
-```
-
-
-Weeks in the Charts
-```{r}
-billboard |>
-  mutate(weeks = as.numeric(Weeks.in.Charts)) |>
-  arrange(desc(weeks))
-
-billboard |>
-  group_by(Artist) |>
-  summarize(peak = max(Weeks.in.Charts)) |>
-  arrange(desc(peak))
-```
-
-```{r}
 hot100 <- read.csv("~/ds212-project-group-7/data/hot100.csv") 
+```
 
+Wrangling Date Variables
+```{r}
 hot100 <- hot100 |>
   mutate(Date = as.Date(Date)) |>
   mutate(year = year(Date)) |>
@@ -48,112 +22,21 @@ hot100 <- hot100 |>
   mutate(Weeks.in.Charts = as.numeric(Weeks.in.Charts))
 ```
 
-
+Dates Represented in Data Set
 ```{r}
 hot100 |>
-  filter(year == 2024) |>
-  filter(month == 7) |>
-  filter(Peak.Position == 1) |>
-  arrange(desc(Weeks.in.Charts)) |>
-  head(20) |>
-  ggplot(aes(x = Date, y = Rank, color = Song)) +
-  geom_line()
-```
-
-
-```{r}
-hot100 |>
-  filter(year == 2024) |>
-  group_by(Song, Artist, Date, Rank) |>
-  summarize(weeks = max(Weeks.in.Charts)) |>
-  arrange(desc(weeks)) |>
-  head(10) |>
-  ggplot(aes(x = Date, y = Rank, color = Song)) +
-  geom_line()
-```
-
-
-```{r}
-hot100 |>
-  filter(year == 2024,
-         month == 7,
-         Peak.Position == 1) |>
-  ggplot(aes(x = Date, y = Rank, color = Song)) +
-  geom_line()
+  ggplot(aes(x = year)) +
+  geom_bar() +
+  theme_minimal()
   
 ```
 
+Time Spent On Chart (Weeks)
 ```{r}
 hot100 |>
-  group_by(Song, year, Artist) |>
-  summarize(weeks = max(Weeks.in.Charts, na.rm = TRUE)) |>
-  arrange(desc(weeks)) |>
-  head(10) |>
-  ggplot(aes(x = Song, y = weeks, fill = Artist)) +
-  geom_col() +
-  labs(title = "Top Ten Songs with Most Time Spent on Billboard Chart") +
-  theme(axis.text.x = element_text(angle = 30)) 
-```
-```{r}
-hot100 |>
-  filter(Rank == 1) |>
-  group_by(Artist, Song, year) |>
-  count() |>
-  filter(n > 13) |>
-  unite("artistSong", Song:Artist, remove = FALSE) |>
-  mutate(artistSong = str_replace(artistSong, "_", ", ")) |>
-  ggplot(aes(y = fct_reorder(artistSong, n), x = n, label = year)) +
-  geom_col(fill = "lightblue") +
-  geom_text(hjust = 1.3) +
-  labs(title = "Songs With Longest Time at Number One",
-       y = "Song, Artist",
-       x = "Number of Weeks")
-  
-  
-```
-
-```{r}
-hot100 |>
-  filter(Song == "Old Town Road") |>
-  select(Song, Artist, Date, Rank) |>
-  ggplot(aes(x = Date, y = Rank)) +
-  geom_point() +
-  scale_y_reverse() +
-  labs(title = "Old Town Road by Lil Nas X Featuring Billy Ray Cyrus",
-       subtitle = "Billboard Chart Rank Progression")
-
-hot100 |>
-  filter(Song == "A Bar Song (Tipsy)") |>
-  select(Song, Artist, Date, Rank) |>
-  ggplot(aes(x = Date, y = Rank)) +
-  geom_point() +
-  scale_y_reverse() +
-  labs(title = "A Bar Song (Tipsy) by Shaboozey",
-       subtitle = "Billboard Chart Rank Progression")
-
-hot100 |>
-  filter(Song == "Last Night") |>
-  filter(Artist == "Morgan Wallen") |>
-  select(Song, Artist, Date, Rank) |>
-  ggplot(aes(x = Date, y = Rank)) +
-  geom_point() +
-  scale_y_reverse() +
-  labs(title = "Last Night by Morgan Wallen",
-       subtitle = "Billboard Chart Rank Progression")
-
-hot100 |>
-  filter(Song == "Despacito") |>
-  select(Song, Artist, Date, Rank) |>
-  ggplot(aes(x = Date, y = Rank)) +
-  geom_point() +
-  scale_y_reverse() +
-  labs(title = "Despacito by Luis Fonsi & Daddy Yankee Featuring Justin Bieber",
-       subtitle = "Billboard Chart Rank Progression")
-  
-```
-
-```{r}
-hot100 |>
-  arrange(desc(Weeks.in.Charts))
+  group_by(Song, Artist) |>
+  summarize(max_length = max(Weeks.in.Charts, na.rm = TRUE)) |>
+  ggplot(aes(x = max_length)) +
+  geom_bar()
 ```
 

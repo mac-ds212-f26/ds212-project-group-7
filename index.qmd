@@ -1,10 +1,16 @@
 ---
-title: "Report"
+title: "Music Popularity: How Have Top Songs Changed Over Time"
 ---
 
-Your report goes here.
+#Motivation
 
-```{r}
-# a test code chunk
-```
+We wanted to do this project because we were curious about what music trends we could observe through analysis of Billboard chart data and band performance data. The popularity of certain genres, artists, and themes can be dependent on a variety of cultural factors, and therefore music can provide insights into broader culture. 
+
+#Research Questions
+
+- Which songs and artists have been the most popular over time?
+- How long do songs spend on music charts and what is the rank trajectory of the most popular songs?
+- Which songs are most popular during the summer - what has been the 'song of the summer'?
+- What are the chances of bands building fan bases to play at large music venues?
+- When have bands found success and how long did it take?
 
