@@ -1,5 +1,42 @@
 ---
-title: "Member 2 First Name & Last Name Initial"
+title: "Annabelle A."
 ---
 
-Your exploratory data analysis of the team datasets go here.
+##Exploratory Data
+
+Loading Data
+```{r}
+library(tidyverse)
+library(forcats)
+library(stringr)
+hot100 <- read.csv("~/ds212-project-group-7/data/hot100.csv") 
+```
+
+Wrangling Date Variables
+```{r}
+hot100 <- hot100 |>
+  mutate(Date = as.Date(Date)) |>
+  mutate(year = year(Date)) |>
+  mutate(month = month(Date)) |>
+  mutate(week = week(Date)) |>
+  mutate(Weeks.in.Charts = as.numeric(Weeks.in.Charts))
+```
+
+Dates Represented in Data Set
+```{r}
+hot100 |>
+  ggplot(aes(x = year)) +
+  geom_bar() +
+  theme_minimal()
+  
+```
+
+Time Spent On Chart (Weeks)
+```{r}
+hot100 |>
+  group_by(Song, Artist) |>
+  summarize(max_length = max(Weeks.in.Charts, na.rm = TRUE)) |>
+  ggplot(aes(x = max_length)) +
+  geom_bar()
+```
+

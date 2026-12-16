@@ -1,0 +1,21 @@
+---
+title: "Data Insights & Conclusion"
+format: html
+---
+
+#Observations
+
+- The data shows that becoming a successful musician is extremely difficult. While thousands of bands perform at smaller venues, only a small percentage make it to larger venues. The first two graphs highlight how competitive the music industry is and how different artists' paths to success can be.
+- The songs with the longest time spent on the Billboard chart have almost all been within about the last thirty years, with the most popular songs being within the last ten years.
+- Several of the songs that spent the most time at the number one spot were number one during the summer time.
+- There is considerable variation in the chart rank trajectory of popular songs - there isn't a consistent pattern that songs follow on the chart.
+
+#Conclusions
+
+- We learned that performing at smaller venues does not necessarily mean an artist will eventually become successful. The data helped me understand how rare it is for musicians to reach larger venues and how much artists' career paths can differ.
+- The success of a song won't necessarily follow a specific formula - what people will like or dislike can change based on many different cultural factors, so while it is interesting to look at how songs have performed on the Billboard chart throughout the years, there aren't consistent enough patterns to come up with a specific formula for success. This is a good thing - music is an art and it's very subjective, and it keeps the world interesting if we can't always predict how a song will exist in the public consciousness!
+
+#Limitations and Future Work
+
+- Our data only examines specific elements of music success. The venues that bands are able to play and the Billboard chart rankings don't capture the other ways that people connect with songs and musicians: individual listening patterns, covers of songs, use of music on social media, people recommending songs or artists, and so many other possible metrics for the success of musicians. Additionally, we didn't explore the other side of success, which is everything invested into a band or a song in order for it to reach an audience, such as marketing and production costs. Lastly, there are so many elements to a song that could factor into its success and provide insights about what people consider to be important, such as phrases used in lyrics, instruments, genre, and overall themes. 
+- In the future, we could expand on our analysis by widening our data sources to include more success metrics and more detailed data about songs.
