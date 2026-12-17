@@ -1,0 +1,8 @@
+---
+title: "video"
+format: html
+---
+
+
+{{< video https://youtu.be/gkwOAhcRRJ4 >}}
+

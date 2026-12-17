@@ -61,6 +61,7 @@ book:
     - annabelle_viz/annabelle.qmd
     - ebyan.qmd
     - slides.qmd
+    - video.qmd
 
     - part: "EDA"
       chapters:
