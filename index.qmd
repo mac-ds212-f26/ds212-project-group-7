@@ -18,3 +18,9 @@ We wanted to do this project because we were curious about what music trends we 
 
 - **[The Pudding – The Unlikely Odds of Making It Big](https://pudding.cool/2017/01/making-it-big/):** Provides the original research and concert venue information used to explore the challenges bands face when reaching larger venues.
 - **[Billboard Charts](https://www.billboard.com/charts/):** Provides music chart rankings and information used to examine song popularity and performance over time.
+
+# Data Story
+
+Music popularity is constantly changing, but what does it actually take for a song or artist to become successful? Our project explores the relationship between musical popularity, chart performance, and an artist's ability to reach larger audiences. By examining Billboard rankings over time, we can identify popular songs, recognize changes in music trends, and understand how long songs maintain their success on the charts. Looking at seasonal popularity also helps reveal how certain songs become associated with particular times of the year.
+
+But, success isn't only measured by chart rankings. The concert venue data from The Pudding provides another perspective by showing the challenges bands face as they try to grow their audiences and perform at larger venues. Together, these datasets tell a broader story about the music industry: popularity can be measured through chart performance, but building a lasting fan base and reaching larger audiences are also important parts of musical success. Ultimately, this project uses data to explore how music popularity develops, changes, and translates into success over time.
