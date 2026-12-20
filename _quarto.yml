@@ -46,7 +46,7 @@ book:
 
   sidebar:
     title: "Team Ebyan & Annabelle"
-    logo: assets/sidebar-logo.png
+    logo: assets/musicLogo.png
     logo-alt: "Random negative space illustration"
     collapse-level: 2
     style: "docked"
@@ -58,8 +58,6 @@ book:
 
   chapters:
     - index.qmd
-    - annabelle_viz/annabelle.qmd
-    - ebyan.qmd
     - slides.qmd
     - video.qmd
 
